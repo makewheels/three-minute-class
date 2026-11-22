@@ -34,6 +34,7 @@
 | [audio/manifest.json](audio/manifest.json) | 场景起点、时长、逐句字幕 |
 | [subtitles/storage-tiers.srt](subtitles/storage-tiers.srt) | 上传 B 站时可作为 CC 字幕 |
 | [cover/cover.svg](cover/cover.svg) | 矢量封面 |
+| B 站 | [BV1SDyVzDERF](https://www.bilibili.com/video/BV1SDyVzDERF) · AIGC 2026 合集 |
 | [cover/cover.html](cover/cover.html) | 封面设计源文件（可生成 B 站用 PNG） |
 
 ## 制作说明

@@ -26,6 +26,7 @@
 | 配音 | [audio/narration.m4a](episodes/003-storage-tiers/audio/narration.m4a) |
 | 字幕 | [subtitles/storage-tiers.srt](episodes/003-storage-tiers/subtitles/storage-tiers.srt) |
 | 封面 | [cover/cover.svg](episodes/003-storage-tiers/cover/cover.svg) |
+| B 站 | [BV1SDyVzDERF](https://www.bilibili.com/video/BV1SDyVzDERF) · AIGC 2026 合集 |
 | 时长 | 5 分 26 秒 · 1920 × 1080 · 30fps |
 
 本地预览网页播放器：
