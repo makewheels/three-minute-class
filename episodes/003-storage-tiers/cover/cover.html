@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>封面 · 一条视频的存储之旅</title>
+<style>
+  :root {
+    --ink: #171614;
+    --body: #3f3a34;
+    --muted: #7a746b;
+    --line: #e7e1d7;
+    --soft: #f8f5ef;
+    --red: #c8332d;
+    --blue: #2358a5;
+    --green: #1e7a4c;
+    --amber: #b8860b;
+    --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    --mono: "SF Mono", "JetBrains Mono", "Menlo", monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; }
+  body {
+    font-family: var(--sans);
+    color: var(--ink);
+    background: #fff;
+    -webkit-font-smoothing: antialiased;
+  }
+  .cover {
+    position: relative;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    background:
+      radial-gradient(1100px 700px at 4% -10%, rgba(200, 51, 45, 0.07), transparent 62%),
+      radial-gradient(900px 700px at 104% 110%, rgba(35, 88, 165, 0.05), transparent 62%),
+      #fff;
+  }
+  .masthead {
+    position: absolute;
+    top: 58px;
+    left: 88px;
+    right: 88px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+  }
+  .mark { width: 16px; height: 16px; border-radius: 2px; background: var(--red); transform: rotate(45deg); }
+  .brand span { font-size: 18px; font-weight: 400; letter-spacing: 0.08em; color: var(--muted); }
+  .tag { font-size: 18px; letter-spacing: 0.16em; color: var(--muted); }
+  .rule { position: absolute; top: 126px; left: 88px; right: 88px; height: 1px; background: var(--line); }
+
+  .main {
+    position: absolute;
+    inset: 180px 88px 110px;
+    display: grid;
+    grid-template-columns: 1.02fr 0.98fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .copy h1 {
+    margin: 0;
+    font-size: 120px;
+    line-height: 1.1;
+    font-weight: 700;
+    letter-spacing: -0.05em;
+  }
+  .copy h1 em { font-style: normal; color: var(--red); }
+  .sub {
+    margin: 34px 0 0;
+    font-size: 46px;
+    line-height: 1.4;
+    color: var(--body);
+    letter-spacing: -0.01em;
+  }
+  .chips { display: flex; gap: 12px; margin-top: 32px; }
+  .chips span {
+    padding: 9px 18px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.8);
+    font-size: 21px;
+    color: var(--muted);
+  }
+  .copy-foot {
+    margin-top: 46px;
+    font-family: var(--mono);
+    font-size: 19px;
+    color: var(--muted);
+  }
+  .copy-foot::before {
+    content: "";
+    display: inline-block;
+    width: 8px; height: 8px;
+    margin-right: 11px;
+    border-radius: 50%;
+    background: var(--red);
+    vertical-align: 2px;
+  }
+
+  .visual { position: relative; height: 780px; }
+  .file-card {
+    position: absolute;
+    left: 40px;
+    top: 0;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 330px;
+    padding: 14px 18px;
+    border: 1px solid #e3ddd2;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 18px 36px rgba(45, 35, 20, 0.12);
+  }
+  .file-icon { width: 44px; height: 56px; flex: 0 0 auto; }
+  .file-icon svg { width: 100%; height: 100%; }
+  .file-name { font-family: var(--mono); font-size: 19px; }
+  .file-meta { margin-top: 3px; font-size: 17px; color: var(--muted); }
+  .stack { position: absolute; left: 0; right: 0; top: 92px; display: flex; flex-direction: column; gap: 18px; }
+  .tier {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    height: 190px;
+    padding: 22px 30px;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: #fff;
+  }
+  .tier.hot { background: #fbedeb; border-color: #f3c9c4; }
+  .tier.warm { background: #f8f5ef; }
+  .tier.cold { background: #f8f2e6; border-color: #e7dcc6; }
+  .tier-icon { width: 118px; height: 92px; flex: 0 0 auto; }
+  .tier-icon svg { width: 100%; height: 100%; }
+  .tier-name { font-size: 34px; font-weight: 700; }
+  .tier-alias {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 4px 12px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.8);
+    font-size: 19px;
+    color: var(--muted);
+  }
+  .tier-note { margin-left: auto; text-align: right; font-size: 21px; line-height: 1.5; color: var(--muted); }
+  .tier-note b { display: block; font-size: 24px; color: var(--ink); }
+  .arrow-down {
+    position: absolute;
+    right: 32px;
+    top: 82px;
+    width: 30px;
+    height: 760px;
+  }
+  .arrow-down line { stroke: #cfc7ba; stroke-width: 3; stroke-dasharray: 8 8; }
+  .badge {
+    position: absolute;
+    left: 12px;
+    bottom: 22px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 22px;
+    border: 2px solid var(--red);
+    border-radius: 999px;
+    background: #fff;
+    color: var(--red);
+    font-size: 24px;
+    font-weight: 700;
+    box-shadow: 0 14px 30px rgba(200, 51, 45, 0.12);
+  }
+  .badge b { font-size: 40px; line-height: 1; }
+  .bottom-rule { position: absolute; left: 88px; right: 88px; bottom: 62px; height: 1px; background: var(--line); }
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="masthead">
+    <div class="brand"><span class="mark"></span>三分钟课堂 <span>EP.03</span></div>
+    <div class="tag">存储分层 · 成本优化</div>
+  </div>
+  <div class="rule"></div>
+
+  <div class="main">
+    <div class="copy">
+      <h1>一条视频的<br><em>存储之旅</em></h1>
+      <p class="sub">从上传到冷存储，6 分钟看懂<br>平台怎么把成本压下来。</p>
+      <div class="chips"><span>SSD</span><span>氦气机械盘</span><span>LTO 磁带</span></div>
+      <div class="copy-foot">github.com/makewheels/three-minute-class</div>
+    </div>
+
+    <div class="visual">
+      <div class="file-card">
+        <div class="file-icon">
+          <svg viewBox="0 0 160 200"><path d="M24 8h84l28 28v156H24z" fill="#fff" stroke="#2358a5" stroke-width="6"/><path d="M108 8v28h28" fill="none" stroke="#2358a5" stroke-width="6"/><circle cx="80" cy="118" r="34" fill="none" stroke="#2358a5" stroke-width="6"/><path d="M70 100l30 18-30 18z" fill="#2358a5"/></svg>
+        </div>
+        <div>
+          <div class="file-name">game-record.mp4</div>
+          <div class="file-meta">100 GB · 播放 0</div>
+        </div>
+      </div>
+
+      <svg class="arrow-down" viewBox="0 0 30 760" aria-hidden="true">
+        <line x1="15" y1="0" x2="15" y2="720"/>
+        <path d="M5 708l10 18 10-18" fill="none" stroke="#cfc7ba" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+
+      <div class="stack">
+        <div class="tier hot">
+          <div class="tier-icon"><svg viewBox="0 0 140 140"><rect x="30" y="30" width="80" height="80" rx="8" fill="#fff" stroke="#c8332d" stroke-width="7"/><rect x="52" y="52" width="36" height="36" rx="4" fill="#c8332d"/><g stroke="#c8332d" stroke-width="6" stroke-linecap="round"><path d="M30 48H14M30 70H14M30 92H14M110 48h16M110 70h16M110 92h16"/><path d="M48 30V14M70 30V14M92 30V14M48 110v16M70 110v16M92 110v16"/></g></svg></div>
+          <div>
+            <div class="tier-name">热层 · SSD</div>
+            <div class="tier-alias">前台</div>
+          </div>
+          <div class="tier-note"><b>索引 · 元数据</b>要快，立刻找到</div>
+        </div>
+
+        <div class="tier warm">
+          <div class="tier-icon"><svg viewBox="0 0 200 140"><rect x="6" y="12" width="188" height="116" rx="10" fill="#fff" stroke="#171614" stroke-width="7"/><circle cx="112" cy="70" r="44" fill="none" stroke="#171614" stroke-width="6"/><circle cx="112" cy="70" r="10" fill="#171614"/><path d="M152 52l22-14" fill="none" stroke="#171614" stroke-width="6" stroke-linecap="round"/><circle cx="176" cy="36" r="7" fill="#171614"/><g stroke="#171614" stroke-width="6" stroke-linecap="round"><path d="M26 42h34M26 62h34M26 82h20"/></g></svg></div>
+          <div>
+            <div class="tier-name">温冷层 · 氦气盘</div>
+            <div class="tier-alias">仓库</div>
+          </div>
+          <div class="tier-note"><b>16–24 TB / 盘</b>顺序读，存大部分视频</div>
+        </div>
+
+        <div class="tier cold">
+          <div class="tier-icon"><svg viewBox="0 0 220 150"><rect x="8" y="14" width="204" height="122" rx="10" fill="#fff" stroke="#b8860b" stroke-width="7"/><circle cx="78" cy="75" r="26" fill="none" stroke="#b8860b" stroke-width="6"/><circle cx="142" cy="75" r="26" fill="none" stroke="#b8860b" stroke-width="6"/><circle cx="78" cy="75" r="7" fill="#b8860b"/><circle cx="142" cy="75" r="7" fill="#b8860b"/><path d="M78 101h64" stroke="#b8860b" stroke-width="6"/><rect x="24" y="112" width="52" height="12" rx="3" fill="#b8860b" opacity=".35"/></svg></div>
+          <div>
+            <div class="tier-name">极冷层 · LTO 磁带</div>
+            <div class="tier-alias">档案馆</div>
+          </div>
+          <div class="tier-note"><b>介质 20–30 元/TB</b>解冻后才能读</div>
+        </div>
+      </div>
+
+      <div class="badge"><b>6</b>分钟，把存储讲明白</div>
+    </div>
+  </div>
+  <div class="bottom-rule"></div>
+</div>
+</body>
+</html>

@@ -2,62 +2,64 @@
 
 用 **HTML + TTS + FFmpeg** 做短知识视频。白底、大字、每页一个概念；脚本、配音、画面、字幕、成片全部开源。时长服务于理解，不为了三分钟加速旁白。
 
-![封面](episodes/002-ps5-security/cover/cover.svg)
+![封面](episodes/003-storage-tiers/cover/cover.svg)
 
 ## 本期
 
+**EP.03 · 一条视频的存储之旅**
+
+一条视频上传之后，平台到底把它变成了什么？为什么有的视频用 SSD，有的用机械盘，有的进磁带？这期按“上传 → 转码 → 切片 → 存储 → 读取”的顺序讲清楚：
+
+- 上传后先转码成多档清晰度，再切成几秒的分片
+- 存储的三笔钱：转码、存储、带宽
+- 按访问频率分成热、温冷、极冷三层
+- 热层 SSD、温冷层氦气机械盘、极冷层 LTO 磁带
+- 磁带怎么“解冻”，为什么点播平台不下磁带
+- 冷门视频首次回源，为什么只慢一两秒
+- 100GB / 1TB 放一年到底多少钱
+
+| | |
+|---|---|
+| 成片 | [out/storage-tiers.mp4](episodes/003-storage-tiers/out/storage-tiers.mp4) |
+| 画面 | [slides/index.html](episodes/003-storage-tiers/slides/index.html) |
+| 脚本 | [script.md](episodes/003-storage-tiers/script.md) |
+| 配音 | [audio/narration.m4a](episodes/003-storage-tiers/audio/narration.m4a) |
+| 字幕 | [subtitles/storage-tiers.srt](episodes/003-storage-tiers/subtitles/storage-tiers.srt) |
+| 封面 | [cover/cover.svg](episodes/003-storage-tiers/cover/cover.svg) |
+| 时长 | 5 分 26 秒 · 1920 × 1080 · 30fps |
+
+本地预览网页播放器：
+
+```bash
+python3 -m http.server 8780 --directory episodes/003-storage-tiers
+# 浏览器打开 http://127.0.0.1:8780/slides/
+```
+
+## 往期
+
 **EP.02 · PS5 防破解：索尼到底做了什么？（完整重做版）**
 
-先把观众当作完全不懂 PS5 的小白：主机是什么，游戏由什么组成，正版可以正常运行。再沿着“文件在我手里，为什么不能随便读、改、绕过检查”的问题，逐步讲明索尼的加密、钥匙隔离、数字签名、内存保护与权限边界。不是解释发售前为什么不能玩，也不保证所有版本绝对无法破解。
+先把观众当作完全不懂 PS5 的小白：主机是什么，游戏由什么组成，正版可以正常运行。再沿着“文件在我手里，为什么不能随便读、改、绕过检查”的问题，逐步讲明索尼的加密、钥匙隔离、数字签名、内存保护与权限边界。
 
 | | |
 |---|---|
 | 成片 | [out/ps5-security.mp4](episodes/002-ps5-security/out/ps5-security.mp4) |
 | 下载 | [GitHub Release · 完整重做版](https://github.com/makewheels/three-minute-class/releases/tag/ep02-ps5-security-revised) |
 | B 站 | [BV1wNW56zEgo](https://www.bilibili.com/video/BV1wNW56zEgo) · AIGC 2026 合集 |
-| 画面 | [slides/index.html](episodes/002-ps5-security/slides/index.html) |
 | 脚本 | [script.md](episodes/002-ps5-security/script.md) |
-| 配音 | [audio/narration.m4a](episodes/002-ps5-security/audio/narration.m4a) |
-| 字幕 | [subtitles/ps5-security.srt](episodes/002-ps5-security/subtitles/ps5-security.srt) |
 | 封面 | [cover/cover.svg](episodes/002-ps5-security/cover/cover.svg) |
-| 来源 | [research/sources.md](episodes/002-ps5-security/research/sources.md) |
 | 时长 | 6 分 9 秒 · 1920 × 1080 · 30fps |
-| 节奏 | 自然语速；每场先看图 1.2 秒，讲完停 2.2 秒，结尾停 4 秒 |
-
-复现：沿用下方流程，将 `EPISODE` 改为 `episodes/002-ps5-security`。本期所有图形均为原创示意，不使用游戏画面；内容不构成对某个固件、游戏或破解期限的保证。
-
-已按确认方向的 [开场 HTML 预览](episodes/002-ps5-security-opening-preview/slides/index.html) 完成全片重做。开场预览作为过程记录保留；当前完整版本以上表为准。[原始三分钟版 Release](https://github.com/makewheels/three-minute-class/releases/tag/ep02-ps5-security) 不覆盖，可对照或回退。
-
-## 往期
 
 **EP.01 · PDF 上的红章，能信吗？**
 
-收到一份带红章的 PDF，怎么判断它不是 P 的？这期用 3 分钟讲清楚：
-
-- 法律为什么只认「可靠的电子签名」
-- 星河科技的采购合同：100 万、SHA-256、私钥签名、公钥验签
-- CA 到底是谁，怎么实名审核、怎么签发证书
-- PDF 签名域里到底写了什么
-- Adobe 签名面板和国内验签平台怎么看
-- 截图 / 打印件能不能当证据，法院看什么
-- 截图、改字、证书过期这三个坑
+3 分钟讲清 CA 电子签章：法律依据、哈希与私钥/公钥、改一个字验签失败、CA 实名审核、PDF 签名域、验签面板和三个坑。
 
 | | |
 |---|---|
 | 成片 | [out/pdf-ca-signature.mp4](episodes/001-pdf-ca-signature/out/pdf-ca-signature.mp4) |
-| 画面 | [slides/index.html](episodes/001-pdf-ca-signature/slides/index.html) |
 | 脚本 | [script.md](episodes/001-pdf-ca-signature/script.md) |
-| 配音 | [audio/narration.m4a](episodes/001-pdf-ca-signature/audio/narration.m4a) |
-| 字幕 | [subtitles/pdf-ca-signature.srt](episodes/001-pdf-ca-signature/subtitles/pdf-ca-signature.srt) |
 | 封面 | [cover/cover.svg](episodes/001-pdf-ca-signature/cover/cover.svg) |
 | 时长 | 2 分 43 秒 · 1920 × 1080 · 30fps |
-
-本地预览网页播放器：
-
-```bash
-python3 -m http.server 8780 --directory episodes/001-pdf-ca-signature
-# 浏览器打开 http://127.0.0.1:8780/slides/
-```
 
 ## 怎么做出来的
 
@@ -90,6 +92,24 @@ episodes/
     script.md     # 分镜与口播稿
     research/     # 事实核对笔记
     slides/       # 播放器 + 渲染源（index.html / css / js / data.js）
+    audio/        # 逐场 mp3、拼接后的 m4a、manifest
+    subtitles/    # SRT / VTT
+    cover/        # 封面 HTML 与 png
+    out/          # 成片、poster
+  002-ps5-security/
+    episode.json  # 元数据、场景、旁白
+    script.md     # 分镜与口播稿
+    research/     # 来源笔记
+    slides/       # 播放器 + 渲染源
+    audio/        # 逐场 mp3、拼接后的 m4a、manifest
+    subtitles/    # SRT / VTT
+    cover/        # 封面 HTML 与 png
+    out/          # 成片、poster
+  003-storage-tiers/
+    episode.json  # 元数据、场景、旁白
+    script.md     # 分镜与口播稿
+    research/     # 数字来源与待核实项
+    slides/       # 播放器 + 渲染源
     audio/        # 逐场 mp3、拼接后的 m4a、manifest
     subtitles/    # SRT / VTT
     cover/        # 封面 HTML 与 png

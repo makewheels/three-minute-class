@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <radialGradient id="warm" cx="6%" cy="-8%" r="62%">
+      <stop offset="0" stop-color="#c8332d" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#c8332d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cool" cx="104%" cy="108%" r="62%">
+      <stop offset="0" stop-color="#2358a5" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#2358a5" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fileShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#2d2314" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#ffffff"/>
+  <rect width="1920" height="1080" fill="url(#warm)"/>
+  <rect width="1920" height="1080" fill="url(#cool)"/>
+
+  <g font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, sans-serif">
+    <rect x="88" y="52" width="16" height="16" rx="2" fill="#c8332d" transform="rotate(45 96 60)"/>
+    <text x="120" y="74" font-size="25" font-weight="600" letter-spacing="4" fill="#171614">三分钟课堂</text>
+    <text x="272" y="72" font-size="18" letter-spacing="1.5" fill="#7a746b">EP.03</text>
+    <text x="1832" y="72" font-size="18" letter-spacing="1.5" fill="#7a746b" text-anchor="end">存储分层 · 成本优化</text>
+  </g>
+  <line x1="88" y1="126" x2="1832" y2="126" stroke="#e7e1d7" stroke-width="1"/>
+
+  <g font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, sans-serif">
+    <text x="88" y="460" font-size="120" font-weight="700" letter-spacing="-6" fill="#171614">一条视频的</text>
+    <text x="88" y="590" font-size="120" font-weight="700" letter-spacing="-6" fill="#c8332d">存储之旅</text>
+    <text x="88" y="678" font-size="44" fill="#3f3a34">从上传到冷存储，6 分钟看懂</text>
+    <text x="88" y="738" font-size="44" fill="#3f3a34">平台怎么把成本压下来。</text>
+
+    <g font-size="20" fill="#7a746b">
+      <rect x="88" y="800" width="78" height="40" rx="20" fill="#fff" stroke="#e7e1d7"/>
+      <text x="127" y="827" text-anchor="middle">SSD</text>
+      <rect x="178" y="800" width="140" height="40" rx="20" fill="#fff" stroke="#e7e1d7"/>
+      <text x="248" y="827" text-anchor="middle">氦气机械盘</text>
+      <rect x="330" y="800" width="130" height="40" rx="20" fill="#fff" stroke="#e7e1d7"/>
+      <text x="395" y="827" text-anchor="middle">LTO 磁带</text>
+    </g>
+
+    <circle cx="96" cy="904" r="4" fill="#c8332d"/>
+    <text x="112" y="912" font-family="SF Mono, Menlo, monospace" font-size="19" fill="#7a746b">github.com/makewheels/three-minute-class</text>
+  </g>
+
+  <!-- 1. file card -->
+  <g filter="url(#fileShadow)">
+    <rect x="1050" y="132" width="330" height="92" rx="14" fill="#ffffff" stroke="#e3ddd2"/>
+  </g>
+  <g transform="translate(1072 150)">
+    <path d="M0 0h37l12 12v56H0z" fill="#fff" stroke="#2358a5" stroke-width="3"/>
+    <path d="M37 0v12h12" fill="none" stroke="#2358a5" stroke-width="3"/>
+    <circle cx="24" cy="40" r="14" fill="none" stroke="#2358a5" stroke-width="3"/>
+    <path d="M19 33l12 7-12 7z" fill="#2358a5"/>
+  </g>
+  <g font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, sans-serif">
+    <text x="1138" y="172" font-family="SF Mono, Menlo, monospace" font-size="19" fill="#171614">game-record.mp4</text>
+    <text x="1138" y="199" font-size="17" fill="#7a746b">100 GB · 播放 0</text>
+  </g>
+
+  <!-- 2. hot tier -->
+  <rect x="1010" y="252" width="760" height="176" rx="20" fill="#fbedeb" stroke="#f3c9c4"/>
+  <g transform="translate(1042 292)" stroke="#c8332d" fill="none" stroke-width="5">
+    <rect x="14" y="14" width="64" height="64" rx="6" fill="#fff"/>
+    <rect x="32" y="32" width="28" height="28" rx="3" fill="#c8332d" stroke="none"/>
+    <path d="M14 28H2M14 46H2M14 64H2M78 28h12M78 46h12M78 64h12M28 14V2M46 14V2M64 14V2M28 78v12M46 78v12M64 78v12"/>
+  </g>
+  <g font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, sans-serif">
+    <text x="1150" y="318" font-size="34" font-weight="700" fill="#171614">热层 · SSD</text>
+    <rect x="1150" y="334" width="72" height="32" rx="16" fill="#fff" stroke="#e7e1d7"/>
+    <text x="1186" y="356" font-size="18" text-anchor="middle" fill="#7a746b">前台</text>
+    <text x="1726" y="318" font-size="23" font-weight="700" fill="#171614" text-anchor="end">索引 · 元数据</text>
+    <text x="1726" y="350" font-size="20" fill="#7a746b" text-anchor="end">要快，立刻找到</text>
+  </g>
+
+  <!-- 3. warm tier -->
+  <rect x="1010" y="446" width="760" height="176" rx="20" fill="#f8f5ef" stroke="#e7e1d7"/>
+  <g transform="translate(1042 480)">
+    <rect x="0" y="6" width="112" height="72" rx="7" fill="#fff" stroke="#171614" stroke-width="5"/>
+    <circle cx="66" cy="42" r="26" fill="none" stroke="#171614" stroke-width="4"/>
+    <circle cx="66" cy="42" r="6" fill="#171614"/>
+    <path d="M92 30l14-9" stroke="#171614" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="108" cy="19" r="4" fill="#171614"/>
+    <path d="M12 22h18M12 34h18M12 46h12" stroke="#171614" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, sans-serif">
+    <text x="1170" y="512" font-size="34" font-weight="700" fill="#171614">温冷层 · 氦气盘</text>
+    <rect x="1170" y="528" width="72" height="32" rx="16" fill="#fff" stroke="#e7e1d7"/>
+    <text x="1206" y="550" font-size="18" text-anchor="middle" fill="#7a746b">仓库</text>
+    <text x="1726" y="512" font-size="23" font-weight="700" fill="#171614" text-anchor="end">16–24 TB / 盘</text>
+    <text x="1726" y="544" font-size="20" fill="#7a746b" text-anchor="end">顺序读，存大部分视频</text>
+  </g>
+
+  <!-- 4. cold tier -->
+  <rect x="1010" y="640" width="760" height="176" rx="20" fill="#f8f2e6" stroke="#e7dcc6"/>
+  <g transform="translate(1042 680)">
+    <rect x="0" y="4" width="116" height="70" rx="7" fill="#fff" stroke="#b8860b" stroke-width="5"/>
+    <circle cx="40" cy="40" r="16" fill="none" stroke="#b8860b" stroke-width="4"/>
+    <circle cx="78" cy="40" r="16" fill="none" stroke="#b8860b" stroke-width="4"/>
+    <circle cx="40" cy="40" r="4" fill="#b8860b"/>
+    <circle cx="78" cy="40" r="4" fill="#b8860b"/>
+    <path d="M40 56h38" stroke="#b8860b" stroke-width="4"/>
+    <rect x="10" y="62" width="26" height="7" rx="2" fill="#b8860b" opacity="0.4"/>
+  </g>
+  <g font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, sans-serif">
+    <text x="1170" y="706" font-size="34" font-weight="700" fill="#171614">极冷层 · LTO 磁带</text>
+    <rect x="1170" y="722" width="90" height="32" rx="16" fill="#fff" stroke="#e7e1d7"/>
+    <text x="1215" y="744" font-size="18" text-anchor="middle" fill="#7a746b">档案馆</text>
+    <text x="1726" y="706" font-size="23" font-weight="700" fill="#171614" text-anchor="end">介质 20–30 元/TB</text>
+    <text x="1726" y="738" font-size="20" fill="#7a746b" text-anchor="end">解冻后才能读</text>
+  </g>
+
+  <!-- 5. badge -->
+  <rect x="1010" y="838" width="340" height="66" rx="33" fill="#fff" stroke="#c8332d" stroke-width="3"/>
+  <text x="1046" y="880" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, sans-serif" font-size="36" font-weight="700" fill="#c8332d">6</text>
+  <text x="1086" y="879" font-family="PingFang SC, Hiragino Sans GB, Noto Sans SC, sans-serif" font-size="23" font-weight="700" fill="#c8332d">分钟，把存储讲明白</text>
+
+  <line x1="88" y1="1018" x2="1832" y2="1018" stroke="#e7e1d7" stroke-width="1"/>
+</svg>
