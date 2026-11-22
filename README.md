@@ -8,15 +8,15 @@
 
 **EP.03 · 一条视频的存储之旅**
 
-一条视频上传之后，平台到底把它变成了什么？为什么有的视频用 SSD，有的用机械盘，有的进磁带？这期按“上传 → 转码 → 切片 → 存储 → 读取”的顺序讲清楚：
+先交代场景：你刚录完一段游戏视频，准备上传。这期只跟这一条视频，慢慢看平台会怎么处理它：
 
-- 上传后先转码成多档清晰度，再切成几秒的分片
+- 上传后先转码成标清 / 高清 / 全高清，再切成几秒的分片
 - 存储的三笔钱：转码、存储、带宽
-- 按访问频率分成热、温冷、极冷三层
-- 热层 SSD、温冷层氦气机械盘、极冷层 LTO 磁带
+- 按“有没有人看”分成三层：常看的、偶尔看的、几乎没人看
+- 常看的放 SSD，大部分放机械盘，几乎没人看的放磁带
 - 磁带怎么“解冻”，为什么点播平台不下磁带
 - 冷门视频首次回源，为什么只慢一两秒
-- 100GB / 1TB 放一年到底多少钱
+- 100GB 放一年几块钱；热门视频的带宽才是大头
 
 | | |
 |---|---|
@@ -26,8 +26,8 @@
 | 配音 | [audio/narration.m4a](episodes/003-storage-tiers/audio/narration.m4a) |
 | 字幕 | [subtitles/storage-tiers.srt](episodes/003-storage-tiers/subtitles/storage-tiers.srt) |
 | 封面 | [cover/cover.svg](episodes/003-storage-tiers/cover/cover.svg) |
-| B 站 | [BV1SDyVzDERF](https://www.bilibili.com/video/BV1SDyVzDERF) · AIGC 2026 合集 |
-| 时长 | 5 分 26 秒 · 1920 × 1080 · 30fps |
+| B 站 | [BV11Ay5zkEVw](https://www.bilibili.com/video/BV11Ay5zkEVw) · AIGC 2026 合集 |
+| 时长 | 4 分 59 秒 · 1920 × 1080 · 30fps |
 
 本地预览网页播放器：
 

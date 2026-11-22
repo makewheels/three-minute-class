@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>三分钟课堂 · 你传的视频，后来去哪了？</title>
+<title>三分钟课堂 · 一条视频的存储之旅</title>
 <link rel="stylesheet" href="slides.css">
 <link rel="stylesheet" href="ep03.css">
 </head>
@@ -57,12 +57,6 @@
           <path d="M18 34v72c0 11 23 20 52 20s52-9 52-20V34" fill="none" stroke="currentColor" stroke-width="7"/>
           <path d="M18 70c0 11 23 20 52 20s52-9 52-20" fill="none" stroke="currentColor" stroke-width="6"/>
         </symbol>
-        <symbol id="i-cloud" viewBox="0 0 180 120">
-          <path d="M42 96a30 30 0 0 1-4-60 42 42 0 0 1 80-10 34 34 0 0 1 24 70z" fill="#fff" stroke="currentColor" stroke-width="7"/>
-          <g fill="currentColor">
-            <circle cx="58" cy="70" r="6"/><circle cx="90" cy="70" r="6"/><circle cx="122" cy="70" r="6"/>
-          </g>
-        </symbol>
         <symbol id="i-play" viewBox="0 0 120 120">
           <circle cx="60" cy="60" r="52" fill="currentColor"/>
           <path d="M48 38l34 22-34 22z" fill="#fff"/>
@@ -83,24 +77,6 @@
           <circle cx="60" cy="60" r="52" fill="currentColor"/>
           <path d="M40 40l40 40M80 40L40 80" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
         </symbol>
-        <symbol id="i-snow" viewBox="0 0 120 120">
-          <g stroke="currentColor" stroke-width="7" stroke-linecap="round">
-            <path d="M60 12v96M18 36l84 48M102 36L18 84"/>
-            <path d="M60 28l-12-12M60 28l12-12M60 92l-12 12M60 92l12 12"/>
-          </g>
-        </symbol>
-        <symbol id="i-coin" viewBox="0 0 120 120">
-          <circle cx="60" cy="60" r="48" fill="#fff" stroke="currentColor" stroke-width="8"/>
-          <path d="M42 42l18 24 18-24M60 66v20M48 72h24M48 82h24" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
-        </symbol>
-        <symbol id="i-cdn" viewBox="0 0 160 120">
-          <circle cx="30" cy="84" r="14" fill="currentColor"/>
-          <circle cx="80" cy="44" r="16" fill="currentColor"/>
-          <circle cx="130" cy="84" r="14" fill="currentColor"/>
-          <g stroke="currentColor" stroke-width="5" opacity=".45">
-            <path d="M42 76l24-22M96 52l20 22"/>
-          </g>
-        </symbol>
       </defs>
     </svg>
 
@@ -112,357 +88,233 @@
 
     <main id="scenes">
 
-      <!-- 01 上传之后 -->
-      <section class="scene scene2-journey" data-scene="journey">
+      <!-- 01 开场 -->
+      <section class="scene s1" data-scene="hook">
+        <div class="s1-copy">
+          <div class="kicker">开场</div>
+          <h2 class="headline">先看一条视频</h2>
+          <p class="lead anim" data-anim="fade-up" data-delay="2.8">你刚录完一段游戏视频，<br>想传到视频平台。</p>
+          <p class="s1-q anim" data-anim="fade-up" data-delay="6.9">点下上传之前，<br>你想过平台会怎么处理它吗？</p>
+          <p class="s1-scope anim" data-anim="fade-up" data-delay="12.2">这期只跟一条视频，从上传看到点开。</p>
+          <p class="s1-note anim" data-anim="fade-in" data-delay="20.0">不着急，一步一步来。</p>
+        </div>
+        <div class="s1-visual">
+          <div class="s1-file anim" data-anim="pop" data-delay="0.6">
+            <svg class="icon blue" viewBox="0 0 160 200"><use href="#i-file"/></svg>
+            <div>
+              <div class="s1-file-name">游戏录屏</div>
+              <div class="s1-file-meta">100 GB</div>
+            </div>
+          </div>
+          <div class="s1-upload anim" data-anim="fade-up" data-delay="4.2">上传</div>
+          <div class="s1-qmark anim" data-anim="pop" data-delay="6.9">?</div>
+        </div>
+      </section>
+
+      <!-- 02 上传之后 -->
+      <section class="scene s2" data-scene="process">
         <div class="kicker">01 / 上传之后</div>
-        <h2 class="headline">一条视频上传之后</h2>
-        <p class="lead">它不会原样躺在文件夹里，而是变成另一套文件。</p>
-        <div class="journey-flow">
-          <div class="jstep anim" data-anim="fade-up" data-delay="0.3">
-            <div class="jicon"><svg class="icon blue" viewBox="0 0 160 200"><use href="#i-file"/></svg></div>
-            <strong>上传</strong>
-            <span>100 GB 录屏</span>
-          </div>
-          <div class="jarrow anim" data-anim="fade-in" data-delay="0.45">→</div>
-          <div class="jstep anim" data-anim="fade-up" data-delay="0.6">
-            <div class="jscreens"><i>360P</i><i>720P</i><i>1080P</i></div>
+        <h2 class="headline">平台先做两件事</h2>
+        <div class="s2-grid">
+          <div class="s2-step anim" data-anim="fade-up" data-delay="4.5">
+            <div class="s2-num">第 1 步</div>
             <strong>转码</strong>
-            <span>一档变多档</span>
+            <div class="s2-screens anim" data-anim="fade-up" data-delay="4.6">
+              <span>标清</span><span>高清</span><span>全高清</span>
+            </div>
+            <p>同一段视频，转成几个版本。</p>
           </div>
-          <div class="jarrow anim" data-anim="fade-in" data-delay="0.75">→</div>
-          <div class="jstep anim" data-anim="fade-up" data-delay="0.9">
-            <div class="jslices"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="s2-arrow anim" data-anim="fade-in" data-delay="4.8">→</div>
+          <div class="s2-step anim" data-anim="fade-up" data-delay="4.6">
+            <div class="s2-num">第 2 步</div>
             <strong>切片</strong>
-            <span>每段几秒</span>
-          </div>
-          <div class="jarrow anim" data-anim="fade-in" data-delay="1.05">→</div>
-          <div class="jstep anim" data-anim="fade-up" data-delay="1.2">
-            <div class="jicon"><svg class="icon ink" viewBox="0 0 140 150"><use href="#i-db"/></svg></div>
-            <strong>对象存储</strong>
-            <span>原片也保留</span>
+            <div class="s2-strip anim" data-anim="fade-up" data-delay="22.4">
+              <i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <p class="anim" data-anim="fade-in" data-delay="22.8">每个版本，切成几秒一段。</p>
           </div>
         </div>
-        <div class="journey-note">切成小片，是为了点开就能播，不用等整个文件下完。</div>
+        <div class="s2-note anim" data-anim="fade-up" data-delay="27.2">点开就能播，不用等整个文件下完。</div>
       </section>
 
-      <!-- 02 算账 -->
-      <section class="scene scene2-bill" data-scene="bill">
-        <div class="kicker">01 / 算账</div>
+      <!-- 03 三笔钱 -->
+      <section class="scene s3" data-scene="bill">
+        <div class="kicker">02 / 三笔钱</div>
         <h2 class="headline">存储要花三笔钱</h2>
-        <div class="bill-cards">
-          <div class="bill-card anim" data-anim="fade-up" data-delay="0.35">
-            <div class="bill-icon"><svg class="icon blue" viewBox="0 0 140 140"><use href="#i-chip"/></svg></div>
-            <strong>转码</strong><span>一次性</span>
-            <p>转成几档清晰度，只花一次算力。</p>
+        <div class="s3-grid">
+          <div class="s3-card anim" data-anim="fade-up" data-delay="4.7">
+            <div class="s3-icon"><svg class="icon blue" viewBox="0 0 140 140"><use href="#i-chip"/></svg></div>
+            <strong>转码</strong><span>做一次</span>
+            <p>上传后转成几个版本。</p>
           </div>
-          <div class="bill-card anim" data-anim="fade-up" data-delay="0.5">
-            <div class="bill-icon"><svg class="icon ink" viewBox="0 0 200 140"><use href="#i-hdd"/></svg></div>
-            <strong>存储</strong><span>按年</span>
-            <p>只要不删，就一直占着盘，按年计费。</p>
+          <div class="s3-card anim" data-anim="fade-up" data-delay="8.3">
+            <div class="s3-icon"><svg class="icon ink" viewBox="0 0 200 140"><use href="#i-hdd"/></svg></div>
+            <strong>存储</strong><span>按年算</span>
+            <p>视频放着，就占着硬盘。</p>
           </div>
-          <div class="bill-card hot anim" data-anim="fade-up" data-delay="0.65">
-            <div class="bill-icon"><svg class="icon red" viewBox="0 0 160 120"><use href="#i-cdn"/></svg></div>
-            <strong>带宽</strong><span class="red">按次</span>
-            <p>有人看才产生流量。热门视频才是烧钱主力。</p>
-          </div>
-        </div>
-        <div class="bill-share">
-          <div class="bill-share-label">点播 IT 成本的大致结构</div>
-          <div class="bill-bar">
-            <span class="bill-bar-ghost">带宽 70–80%</span>
-            <div class="bill-bar-red anim" data-anim="grow-x" data-delay="15.8"><span>带宽 70–80%</span></div>
-            <div class="bill-bar-rest"><span>存储 + 转码 20%</span></div>
+          <div class="s3-card anim" data-anim="fade-up" data-delay="13.0">
+            <div class="s3-icon"><svg class="icon red" viewBox="0 0 120 120"><use href="#i-play"/></svg></div>
+            <strong>带宽</strong><span>有人看才有</span>
+            <p>看得越多，流量越贵。</p>
           </div>
         </div>
-        <div class="bill-takeaway">存储只是小头，<span class="red">带宽才是大头</span>。</div>
+        <p class="s3-note anim" data-anim="fade-up" data-delay="24.6">不是把冷视频删掉，而是把存储成本降下来。</p>
       </section>
 
-      <!-- 03 三层 -->
-      <section class="scene scene2-tiers" data-scene="tiers">
-        <div class="kicker">02 / 三层</div>
-        <h2 class="headline">按访问频率分层</h2>
-        <div class="tier-grid">
-          <div class="tier-col hot anim" data-anim="fade-up" data-delay="0.3">
-            <div class="tier-icon"><svg class="icon red" viewBox="0 0 140 140"><use href="#i-chip"/></svg></div>
-            <strong>热层 · SSD</strong>
-            <span class="tier-alias anim" data-anim="fade-in" data-delay="0.9">前台</span>
-            <p>刚上传、最近常被点<br>索引、元数据、热门分片</p>
-            <div class="tier-meta">快 · 贵 · 小</div>
+      <!-- 04 分三层 -->
+      <section class="scene s4" data-scene="tiers">
+        <div class="kicker">03 / 分三层</div>
+        <h2 class="headline">按“有没有人看”，分三层</h2>
+        <p class="s4-lead anim" data-anim="fade-in" data-delay="1.4">同样一条视频，被点开的次数差别很大。</p>
+        <div class="s4-chips">
+          <span class="anim hot" data-anim="fade-up" data-delay="1.9">每天几千次</span>
+          <span class="anim warm" data-anim="fade-up" data-delay="6.9">几天一次</span>
+          <span class="anim cold" data-anim="fade-up" data-delay="12.0">几年一次</span>
+        </div>
+        <div class="s4-grid">
+          <div class="s4-col hot anim" data-anim="fade-up" data-delay="12.5">
+            <strong>常看的</strong>
+            <em>热数据</em>
+            <div class="s4-dest">放快盘</div>
           </div>
-          <div class="tier-col warm anim" data-anim="fade-up" data-delay="0.55">
-            <div class="tier-icon"><svg class="icon ink" viewBox="0 0 200 140"><use href="#i-hdd"/></svg></div>
-            <strong>温冷层 · 氦气盘</strong>
-            <span class="tier-alias anim" data-anim="fade-in" data-delay="0.9">仓库</span>
-            <p>大部分视频<br>大容量、顺序读</p>
-            <div class="tier-meta">中 · 中 · 大</div>
+          <div class="s4-col warm anim" data-anim="fade-up" data-delay="19.4">
+            <strong>偶尔看的</strong>
+            <em>温冷数据</em>
+            <div class="s4-dest">放普通盘</div>
           </div>
-          <div class="tier-col cold anim" data-anim="fade-up" data-delay="0.7">
-            <div class="tier-icon"><svg class="icon amber" viewBox="0 0 220 150"><use href="#i-tape"/></svg></div>
-            <strong>极冷层 · 磁带</strong>
-            <span class="tier-alias anim" data-anim="fade-in" data-delay="0.9">档案馆</span>
-            <p>几年没人碰<br>解冻后才能读</p>
-            <div class="tier-meta">慢 · 便宜 · 海量</div>
+          <div class="s4-col cold anim" data-anim="fade-up" data-delay="24.8">
+            <strong>几乎没人看</strong>
+            <em>极冷数据</em>
+            <div class="s4-dest">放归档介质</div>
           </div>
         </div>
-        <div class="tier-spectrum anim" data-anim="fade-in" data-delay="1.1">
-          <div class="spectrum-line"></div>
-          <div class="spectrum-labels"><span>访问频率高 · 单位成本高</span><span>访问频率低 · 单位成本低</span></div>
-        </div>
-        <div class="statement">热、温冷、极冷，<span class="red">三种速度，三种单价</span>。</div>
+        <p class="s4-note anim" data-anim="fade-in" data-delay="32.0">先记住这三类，后面分别说。</p>
       </section>
 
-      <!-- 04 热层 -->
-      <section class="scene scene2-ssd" data-scene="ssd">
-        <div class="ssd-copy">
-          <div class="kicker">03 / 热层</div>
-          <h2 class="headline">热数据：<span class="red">SSD</span></h2>
-          <p class="lead">索引、元数据、热门分片，<br>都要能随时找到。</p>
-          <div class="ssd-note anim" data-anim="fade-in" data-delay="0.6">元数据慢了，<br>整个仓库都找不到货。</div>
+      <!-- 05 常看的 SSD -->
+      <section class="scene s5" data-scene="ssd">
+        <div class="kicker">04 / 热数据</div>
+        <h2 class="headline">常看的：<span class="red">SSD</span></h2>
+        <div class="s5-visual anim" data-anim="pop" data-delay="0.6">
+          <svg class="icon red" viewBox="0 0 140 140"><use href="#i-chip"/></svg>
         </div>
-        <div class="iops-card anim" data-anim="pop" data-delay="0.3">
-          <div class="iops-title">4K 随机读 · 单并发</div>
-          <div class="iops-row">
-            <div class="iops-label"><svg class="icon ink small" viewBox="0 0 200 140"><use href="#i-hdd"/></svg>机械盘</div>
-            <div class="iops-track"><div class="iops-fill hdd anim" data-anim="grow-x" data-delay="0.6"></div></div>
-            <div class="iops-value">≈ 100 IOPS</div>
-          </div>
-          <div class="iops-row">
-            <div class="iops-label"><svg class="icon red small" viewBox="0 0 140 140"><use href="#i-chip"/></svg>SSD</div>
-            <div class="iops-track"><div class="iops-fill ssd anim" data-anim="grow-x" data-delay="0.9"></div></div>
-            <div class="iops-value red">数万 IOPS</div>
-          </div>
-          <div class="iops-foot">顺序读差距不大，差的是随机访问。</div>
-          <div class="iops-badge anim" data-anim="pop" data-delay="18.8">差距几百倍</div>
+        <div class="s5-lines">
+          <div class="s5-line anim" data-anim="slide-right" data-delay="3.4">没有磁头，找得快</div>
+          <div class="s5-line anim" data-anim="slide-right" data-delay="10.2">热门视频、文件索引</div>
+          <div class="s5-line warn anim" data-anim="slide-right" data-delay="13.1">贵，容量也小</div>
         </div>
-        <div class="ssd-warn anim" data-anim="fade-up" data-delay="23.4">海量视频全放 SSD？<span class="red">成本会爆炸。</span></div>
+        <p class="s5-note anim" data-anim="fade-in" data-delay="10.2">要的是快，不是大。</p>
       </section>
 
-      <!-- 05 温冷层 -->
-      <section class="scene scene2-helium" data-scene="helium">
-        <div class="kicker">04 / 温冷层</div>
-        <h2 class="headline">温冷数据：氦气机械盘</h2>
-        <div class="helium-visual anim" data-anim="pop" data-delay="0.3">
-          <div class="hdd-drawing">
-            <div class="hdd-case">
-              <div class="platters">
-                <span></span><span></span><span></span><span></span><span></span>
-              </div>
-              <div class="platter-count">最多 10 张盘片</div>
-              <div class="hdd-arm"></div>
-              <div class="hdd-pivot"></div>
-              <div class="he-badge">He</div>
-              <div class="sealed-label">激光焊死 · 无透气孔</div>
-            </div>
-            <div class="hdd-caption">企业氦气盘 · 3.5 英寸</div>
+      <!-- 06 大部分 机械盘 -->
+      <section class="scene s6" data-scene="hdd">
+        <div class="kicker">05 / 温冷数据</div>
+        <h2 class="headline">大部分：<span class="red">机械盘</span></h2>
+        <div class="s6-visual anim" data-anim="pop" data-delay="0.6">
+          <div class="s6-hdd">
+            <svg class="icon ink" viewBox="0 0 200 140"><use href="#i-hdd"/></svg>
+            <div class="s6-he">He</div>
           </div>
-
+          <div class="s6-sealed">盘腔充氦气</div>
         </div>
-        <div class="helium-stats">
-          <div class="hstat anim" data-anim="slide-right" data-delay="0.4">
-            <span>盘片</span><strong>7–10 张</strong><em>空气盘最多几张</em>
-          </div>
-          <div class="hstat anim" data-anim="slide-right" data-delay="0.55">
-            <span>单盘容量</span><strong>16 / 20 / 24 TB</strong><em>同样机柜装更多</em>
-          </div>
-          <div class="hstat anim" data-anim="slide-right" data-delay="0.7">
-            <span>顺序读</span><strong>250–280 MB/s</strong><em>喂视频码率够了</em>
-          </div>
-          <div class="hstat good anim" data-anim="slide-right" data-delay="0.85">
-            <span>冗余</span><strong>EC 纠删码</strong><em>比三副本省盘</em>
-          </div>
+        <div class="s6-lines">
+          <div class="s6-line anim" data-anim="fade-up" data-delay="6.0">氦气轻，阻力小，能塞更多盘片。</div>
+          <div class="s6-line anim" data-anim="fade-up" data-delay="10.6">单块盘做到十几到二十几 TB。</div>
+          <div class="s6-line anim" data-anim="fade-up" data-delay="18.8">视频是顺序读，正好合它的脾气。</div>
         </div>
-        <div class="helium-key">视频是顺序读，<span class="red">正好是机械盘的强项</span>。</div>
-        <div class="helium-ec anim" data-anim="fade-up" data-delay="37.5">纠删码：切块加校验，坏一块也能恢复。</div>
       </section>
 
-      <!-- 06 极冷层 -->
-      <section class="scene scene2-tape" data-scene="tape">
-        <div class="kicker">05 / 极冷层</div>
-        <h2 class="headline">极冷数据：<span class="red">LTO 磁带</span></h2>
-        <div class="tape-visual anim" data-anim="pop" data-delay="0.3">
-          <svg class="icon amber" viewBox="0 0 220 150"><use href="#i-tape"/></svg>
-          <div class="tape-robot"><svg class="icon ink" viewBox="0 0 160 160"><use href="#i-robot"/></svg></div>
-          <div class="tape-caption">LTO 磁带 + 自动磁带库</div>
+      <!-- 07 没人看的 磁带 -->
+      <section class="scene s7" data-scene="tape">
+        <div class="kicker">06 / 极冷数据</div>
+        <h2 class="headline">没人看的：<span class="red">磁带</span></h2>
+        <div class="s7-visual">
+          <div class="s7-tape anim" data-anim="pop" data-delay="0.6">
+            <svg class="icon amber" viewBox="0 0 220 150"><use href="#i-tape"/></svg>
+          </div>
+          <div class="s7-price anim" data-anim="fade-in" data-delay="3.2">介质几十块 / TB</div>
         </div>
-        <div class="tape-costs">
-          <div class="cost-group">
-            <div class="cost-title">介质单价 <span>元 / TB · 裸介质</span></div>
-            <div class="cost-row">
-              <span class="cost-name">磁带</span>
-              <div class="cost-track"><div class="cost-fill tape anim" data-anim="grow-x" data-delay="0.6"></div></div>
-              <span class="cost-val">20–30</span>
-            </div>
-            <div class="cost-row">
-              <span class="cost-name">氦气盘</span>
-              <div class="cost-track"><div class="cost-fill hdd anim" data-anim="grow-x" data-delay="0.8"></div></div>
-              <span class="cost-val">100–150</span>
-            </div>
-          </div>
-          <div class="cost-group">
-            <div class="cost-title">全成本 <span>美元 / TB / 年</span></div>
-            <div class="cost-row">
-              <span class="cost-name">磁带</span>
-              <div class="cost-track"><div class="cost-fill tape anim" data-anim="grow-x" data-delay="1.0"></div></div>
-              <span class="cost-val">7–15</span>
-            </div>
-            <div class="cost-row">
-              <span class="cost-name">氦气冷池</span>
-              <div class="cost-track"><div class="cost-fill hdd anim" data-anim="grow-x" data-delay="1.2"></div></div>
-              <span class="cost-val">40–80</span>
-            </div>
-          </div>
-          <div class="tape-fixed anim" data-anim="fade-up" data-delay="1.4">
+        <div class="s7-flow-label anim" data-anim="fade-in" data-delay="6.3">读一盘磁带，要三步</div>
+        <div class="s7-flow">
+          <div class="s7-step anim" data-anim="fade-up" data-delay="6.8">
             <svg class="icon red" viewBox="0 0 160 160"><use href="#i-robot"/></svg>
-            <div><strong>但固定开销很贵</strong><span>驱动器几万 / 台；磁带库几十万起</span></div>
+            <span>机械臂找磁带</span>
+          </div>
+          <div class="s7-arrow anim" data-anim="fade-in" data-delay="6.9">→</div>
+          <div class="s7-step anim" data-anim="fade-up" data-delay="7.0">
+            <svg class="icon ink" viewBox="0 0 140 150"><use href="#i-db"/></svg>
+            <span>装进驱动器</span>
+          </div>
+          <div class="s7-arrow anim" data-anim="fade-in" data-delay="7.1">→</div>
+          <div class="s7-step anim" data-anim="fade-up" data-delay="7.2">
+            <svg class="icon green" viewBox="0 0 120 120"><use href="#i-download"/></svg>
+            <span>读回硬盘</span>
           </div>
         </div>
-        <div class="tape-thesis">便宜在<span class="red">“不常碰”</span>：顺序介质，<br>适合整段读，不适合随便跳。</div>
+        <div class="s7-badge anim" data-anim="fade-up" data-delay="15.7">这一步叫解冻，可能要几十分钟</div>
+        <div class="s7-bottom">
+          <div class="s7-verdict bad anim" data-anim="slide-right" data-delay="24.0">
+            <svg class="icon red" viewBox="0 0 120 120"><use href="#i-x"/></svg>
+            <span>点播平台：在线视频不放磁带</span>
+          </div>
+          <div class="s7-verdict good anim" data-anim="slide-left" data-delay="24.2">
+            <svg class="icon green" viewBox="0 0 120 120"><use href="#i-check"/></svg>
+            <span>网盘：几年不动的文件才放</span>
+          </div>
+        </div>
       </section>
 
-      <!-- 07 解冻 -->
-      <section class="scene scene2-thaw" data-scene="thaw">
-        <div class="kicker">06 / 解冻</div>
-        <h2 class="headline">磁带怎么读：<span class="red">先解冻</span></h2>
-        <div class="thaw-flow">
-          <div class="thaw-step anim" data-anim="fade-up" data-delay="0.4">
-            <div class="thaw-icon"><svg class="icon blue" viewBox="0 0 160 200"><use href="#i-file"/></svg></div>
-            <strong>点文件</strong><span>用户发起下载</span>
-          </div>
-          <div class="thaw-arrow anim" data-anim="draw-arrow" data-delay="0.35"></div>
-          <div class="thaw-step anim" data-anim="fade-up" data-delay="0.4">
-            <div class="thaw-icon"><svg class="icon ink" viewBox="0 0 140 150"><use href="#i-db"/></svg></div>
-            <strong>查元数据</strong><span>发现它在磁带库</span>
-          </div>
-          <div class="thaw-arrow anim" data-anim="draw-arrow" data-delay="0.45"></div>
-          <div class="thaw-step anim" data-anim="fade-up" data-delay="0.5">
-            <div class="thaw-icon"><svg class="icon red" viewBox="0 0 160 160"><use href="#i-robot"/></svg></div>
-            <strong>机械臂取带</strong><span>放进驱动器</span>
-          </div>
-          <div class="thaw-arrow anim" data-anim="draw-arrow" data-delay="0.55"></div>
-          <div class="thaw-step anim" data-anim="fade-up" data-delay="0.6">
-            <div class="thaw-icon"><svg class="icon amber" viewBox="0 0 220 150"><use href="#i-tape"/></svg></div>
-            <strong>顺序读出</strong><span>回迁到硬盘</span>
-          </div>
-          <div class="thaw-arrow anim" data-anim="draw-arrow" data-delay="0.65"></div>
-          <div class="thaw-step anim" data-anim="fade-up" data-delay="0.7">
-            <div class="thaw-icon"><svg class="icon green" viewBox="0 0 120 120"><use href="#i-download"/></svg></div>
-            <strong>才能下载</strong><span>解冻完成</span>
+      <!-- 08 点开冷视频 -->
+      <section class="scene s8" data-scene="cold">
+        <div class="kicker">07 / 点开</div>
+        <h2 class="headline">点开一条冷视频</h2>
+        <div class="s8-player">
+          <div class="s8-screen">
+            <div class="s8-spinner anim" data-anim="fade-out" data-delay="7.4"></div>
+            <div class="s8-play anim" data-anim="pop" data-delay="7.4"><svg class="icon red" viewBox="0 0 120 120"><use href="#i-play"/></svg></div>
+            <div class="s8-buffer anim" data-anim="fade-in" data-delay="7.2">回源 1–2 秒</div>
           </div>
         </div>
-        <div class="thaw-badge anim" data-anim="pop" data-delay="12.7">
-          <svg class="icon amber" viewBox="0 0 120 120"><use href="#i-clock"/></svg>
-          <span>解冻：几十分钟到几小时</span>
+        <div class="s8-notes">
+          <div class="s8-note anim" data-anim="fade-up" data-delay="3.5">还在机械盘里，只是不在你附近。</div>
+          <div class="s8-note anim" data-anim="fade-up" data-delay="14.7">热门视频在附近，几乎立刻开始。</div>
         </div>
-        <div class="thaw-compare">
-          <div class="thaw-card bad anim" data-anim="slide-right" data-delay="20.0">
-            <strong>B 站在线点播</strong>
-            <span><svg class="icon red small" viewBox="0 0 120 120"><use href="#i-x"/></svg>稿件不下磁带</span>
-            <p>再冷门，也要能很快打开。</p>
-          </div>
-          <div class="thaw-card good anim" data-anim="slide-left" data-delay="27.4">
-            <strong>百度网盘极冷文件</strong>
-            <span><svg class="icon green small" viewBox="0 0 120 120"><use href="#i-check"/></svg>会进磁带</span>
-            <p>可以接受你排队等解冻。</p>
-          </div>
-        </div>
-        <div class="statement">解冻期间，只能等，<span class="red">不能边读边传</span>。</div>
       </section>
 
-      <!-- 08 点播 -->
-      <section class="scene scene2-coldplay" data-scene="coldplay">
-        <div class="cp-copy">
-          <div class="kicker">07 / 点播</div>
-          <h2 class="headline">冷门视频点开时</h2>
-          <p class="lead">它还在机械盘里，<br>只是不在离你近的节点。</p>
-        </div>
-        <div class="cp-stage">
-          <div class="cp-player anim" data-anim="pop" data-delay="0.3">
-            <div class="cp-player-head"><span>冷门视频 · 720P</span><span class="cp-live">首次点开</span></div>
-            <div class="cp-screen">
-              <div class="cp-spinner anim" data-anim="fade-out" data-delay="5.3"></div>
-              <div class="cp-buffer anim" data-anim="fade-out" data-delay="5.3">缓冲中 · 回源 +1~3s</div>
-              <div class="cp-play anim" data-anim="pop" data-delay="5.4"><svg class="icon red" viewBox="0 0 120 120"><use href="#i-play"/></svg></div>
-            </div>
-            <div class="cp-progress"><div class="cp-progress-fill anim" data-anim="grow-x" data-delay="5.4"></div></div>
-            <div class="cp-legend"><span class="dot red"></span>首帧回源<span class="dot blue"></span>之后顺序读，稳定播放</div>
-          </div>
-          <div class="cp-note anim" data-anim="fade-up" data-delay="5.4">
-            <strong>第一次：</strong>回源到机房 HDD 集群，首帧多等 1–3 秒。
-          </div>
-          <div class="cp-note anim" data-anim="fade-up" data-delay="15.9">
-            <strong>热门视频：</strong>就在 CDN 就近节点，毫秒级。
-          </div>
-          <div class="cp-note warn anim" data-anim="fade-up" data-delay="19.3">
-            <strong>拖进度条：</strong>跳到没缓存的位置，可能再转一次圈。
-          </div>
-        </div>
-        <div class="statement">冷的是缓存，<span class="red">不是硬盘</span>。</div>
-      </section>
-
-      <!-- 09 成本 -->
-      <section class="scene scene2-cost" data-scene="cost">
+      <!-- 09 算一笔账 -->
+      <section class="scene s9" data-scene="cost">
         <div class="kicker">08 / 成本</div>
-        <h2 class="headline">一年的成本</h2>
-        <div class="cost-cards">
-          <div class="cost-card anim" data-anim="fade-up" data-delay="0.35">
-            <span>100 GB 冷视频</span>
+        <h2 class="headline">算一笔账</h2>
+        <div class="s9-rows">
+          <div class="s9-row anim" data-anim="fade-up" data-delay="3.3">
+            <span>100 GB 录屏，放一年</span>
             <strong>几块钱</strong>
-            <em>放一年 · 存储成本</em>
           </div>
-          <div class="cost-card anim" data-anim="fade-up" data-delay="0.5">
-            <span>1 TB 公有云归档</span>
-            <strong>25–50 元</strong>
-            <em>放一年</em>
-          </div>
-          <div class="cost-card anim" data-anim="fade-up" data-delay="0.65">
-            <span>1 TB 自建冷池</span>
-            <strong>40–60 元</strong>
-            <em>放一年 · 零售盘折旧</em>
+          <div class="s9-row hot anim" data-anim="fade-up" data-delay="6.8">
+            <span>这条视频火了，被很多人看</span>
+            <strong class="red">带宽几百上千块</strong>
           </div>
         </div>
-        <div class="cost-compare">
-          <div class="cc-row">
-            <span>存 1 TB 一年</span>
-            <div class="cc-track"><div class="cc-fill store"></div></div>
-            <strong>几十块</strong>
-          </div>
-          <div class="cc-row">
-            <span>被很多人看一遍</span>
-            <div class="cc-track"><div class="cc-fill bandwidth"></div></div>
-            <strong class="red">几百上千块</strong>
-          </div>
-        </div>
-        <div class="statement">存储按“放”收费，<span class="red">带宽按“看”收费</span>。</div>
+        <p class="s9-statement anim" data-anim="fade-up" data-delay="12.5">存储按“放”收费，带宽按“看”收费。</p>
       </section>
 
-      <!-- 10 收束 -->
-      <section class="scene scene2-outro" data-scene="outro">
+      <!-- 10 总结 -->
+      <section class="scene s10" data-scene="outro">
         <div class="kicker">09 / 总结</div>
-        <h2 class="headline">存储分层，<br>就是成本优化。</h2>
-        <div class="outro2-grid">
-          <div class="outro2-list">
-            <div class="anim" data-anim="slide-right" data-delay="0.3">
-              <div class="o2-icon hot"><svg class="icon red" viewBox="0 0 140 140"><use href="#i-chip"/></svg></div>
-              <span>热</span><strong>前台 · SSD</strong>
-            </div>
-            <div class="anim" data-anim="slide-right" data-delay="0.45">
-              <div class="o2-icon warm"><svg class="icon ink" viewBox="0 0 200 140"><use href="#i-hdd"/></svg></div>
-              <span>温冷</span><strong>仓库 · 氦气盘</strong>
-            </div>
-            <div class="anim" data-anim="slide-right" data-delay="0.6">
-              <div class="o2-icon cold"><svg class="icon amber" viewBox="0 0 220 150"><use href="#i-tape"/></svg></div>
-              <span>极冷</span><strong>档案馆 · 磁带</strong>
-            </div>
+        <h2 class="headline">三层存储，一句话</h2>
+        <div class="s10-rows">
+          <div class="s10-row anim" data-anim="slide-right" data-delay="5.3">
+            <span>常看的</span><strong>SSD · 快</strong>
           </div>
-          <div class="outro2-rule anim" data-anim="pop" data-delay="0.8">
-            <span>一句话</span>
-            <strong>用访问频率<br>换成本</strong>
+          <div class="s10-row anim" data-anim="slide-right" data-delay="5.5">
+            <span>大部分</span><strong>机械盘 · 大</strong>
           </div>
-          <div class="outro2-qr anim" data-anim="fade-in" data-delay="0.9">
-            <img src="qr.svg" alt="开源仓库二维码">
-            <div>全部开源</div>
+          <div class="s10-row anim" data-anim="slide-right" data-delay="5.7">
+            <span>几乎没人看的</span><strong>磁带 · 便宜</strong>
           </div>
         </div>
+        <div class="s10-rule anim" data-anim="pop" data-delay="11.2">用访问频率换成本</div>
+        <p class="s10-final anim" data-anim="fade-in" data-delay="16.6">下次上传视频，想一想：它会被放进哪一层？</p>
       </section>
 
     </main>
@@ -476,7 +328,7 @@
 <div class="controls" id="controls">
   <button id="playBtn" aria-label="播放">▶</button>
   <input id="seekBar" type="range" min="0" max="1000" value="0" aria-label="进度">
-  <span class="time" id="timeLabel">00:00 / 05:24</span>
+  <span class="time" id="timeLabel">00:00 / 04:59</span>
   <button id="muteBtn" aria-label="静音">静音</button>
   <button id="fullBtn" aria-label="全屏">全屏</button>
 </div>
